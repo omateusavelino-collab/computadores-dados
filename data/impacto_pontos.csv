@@ -568,7 +568,7 @@ BA,Esplanada,2910602,TELECENTRO DA PESCA MARÉ ASSOCIAÇÃO DE MARISQUEIRAS PESC
 BA,Feira de Santana,2910800,COMUNIDADE QUILOMBOLA MATINHA DOS PRETOS,3,nao,,5 x computadores,,,,15.0,ok
 BA,Feira de Santana,2910800,NÚCLEO CULTURAL EDUCACIONAL E SOCIAL QUILOMBOLA ODUNGE,3,nao,,5 x computadores,,,,15.0,ok
 BA,Feira de Santana,2910800,REFAISA REDE DAS ESCOLAS FAMÍLIAS AGRÍCOLAS INTEGRADAS DO SEMIÁRIDO,10,nao,,5 x computadores,,,,50.0,ok
-BA,Filadélfia,2910859,ASSOCIAÇÃO QUILOMBOLA CABEÇA DO POVOADO DE CABEÇA DE VACA 2,6,nao,,5 x computadores,,,,30.0,ok
+BA,Filadélfia,2910859,ASSOCIAÇÃO QUILOMBOLA CABEÇA DO POVOADO DE CABEÇA DE VACA 2,3,nao,,5 x computadores,,,,15.0,ok
 BA,Filadélfia,2910859,ASSOCIAÇÃO QUILOMBOLA DO POVOADO DE CABEÇA DA VACA 2,3,nao,,5 x computadores,,,,15.0,ok
 BA,Formosa do Rio Preto,2911105,COLÉGIO MUNICIPAL CORAÇÃO DE JESUS,20,sim,29002672,matriculas (INEP/Censo Escolar),695,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,695.0,ok
 BA,Formosa do Rio Preto,2911105,ESCOLA MUNICIPAL ALVARES DE AZEVEDO,20,sim,29002699,matriculas (INEP/Censo Escolar),25,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,25.0,ok
@@ -974,7 +974,7 @@ BA,Vitória da Conquista,2933307,PREFEITURA MUNICIPAL DE VITORIA DA CONQUISTA,6,
 BA,Wenceslau Guimarães,2933505,ASSOCIAÇÃO DE AGRICULTUROES FAMILIARES DE COMUNIDADE REMANESCENTE DE QUILOMBO JERICÓ,3,nao,,5 x computadores,,,,15.0,ok
 BA,Wenceslau Guimarães,2933505,ASSOCIAÇÃO REGIONAL DE COPERAÇÃO AGRICOLA-ARCA,3,nao,,5 x computadores,,,,15.0,ok
 BA,Érico Cardoso,2900504,ASSOCIAÇÃO CULTURAL RECREATIVA E CARNAVALESCA MALÊ DEBALÊ,4,nao,,5 x computadores,,,,20.0,ok
-BA,Érico Cardoso,2900504,ASSOCIAÇÃO REMANESCENTE DOS QUILOMBOLAS DA COMUNIDADE SUSTENTÁVEL DE PARAMIRIM DAS CRIOULAS,3,nao,,5 x computadores,,,,15.0,ok
+BA,Érico Cardoso,2900504,ASSOCIAÇÃO REMANESCENTE DOS QUILOMBOLAS DA COMUNIDADE SUSTENTÁVEL DE PARAMIRIM DAS CRIOULAS,6,nao,,5 x computadores,,,,30.0,ok
 CE,Alto Santo,2300705,ASSOCIAÇÃO DOS TRABALHADORES DE ARMADOR,10,nao,,5 x computadores,,,,50.0,ok
 CE,Alto Santo,2300705,COLÔNIA DE PESCADORES DE ALTO SANTO,2,nao,,5 x computadores,,,,10.0,ok
 CE,Aracati,2301109,AMOP-ASSOCIAÇÃO DOS MORADORES DO BAIRRO PEDREGAL DO MUNICÍPIO C ARACATI,11,nao,,5 x computadores,,,,55.0,ok
@@ -1316,7 +1316,7 @@ CE,Tabuleiro do Norte,2313104,INSTITUTO MÃOS SOLIDARIAS,11,nao,,5 x computadore
 CE,Tauá,2313302,FUNDAÇÃO ESCOLA DE GESTÃO PÚBLICA E QUALIFICAÇÃO DE PESSOAS,10,nao,,5 x computadores,,,,50.0,ok
 CE,Viçosa do Ceará,2314102,EEF FRANCISCO SALES RODRIGUES,15,sim,23014024,matriculas (INEP/Censo Escolar) [via planilha de pares],268,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,268.0,ok
 DF,Brasília,5300108,A VIDA NO CERRADO,6,nao,,5 x computadores,,,,30.0,ok
-DF,Brasília,5300108,ABRIGO DO MARINHEIRO - VOLUNTARIAS CISNE BRANCO,45,nao,,5 x computadores,,,,225.0,ok
+DF,Brasília,5300108,ABRIGO DO MARINHEIRO - VOLUNTARIAS CISNE BRANCO,70,nao,,5 x computadores,,,,350.0,ok
 DF,Brasília,5300108,ADC MOCIDADE DO GAMA,22,nao,,5 x computadores,,,,110.0,ok
 DF,Brasília,5300108,ADMINISTRAÇÃO REGIONAL DO VARJÃO,10,nao,,5 x computadores,,,,50.0,ok
 DF,Brasília,5300108,ADRIANA COMIDA AFRO,1,nao,,5 x computadores,,,,5.0,ok
@@ -1337,7 +1337,7 @@ DF,Brasília,5300108,ASSOCIAÇÃO ATLETICA SANTA MARIA,10,nao,,5 x computadores,
 DF,Brasília,5300108,ASSOCIAÇÃO BATERIA NOTA SHOW,16,nao,,5 x computadores,,,,80.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO BATISTA INDEPENDENTE,15,nao,,5 x computadores,,,,75.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO BENEFICENTE CORAÇÃO DE CRISTO,10,nao,,5 x computadores,,,,50.0,ok
-DF,Brasília,5300108,ASSOCIAÇÃO BENEFICENTE ENSINE A PESCAR - ABEP,35,nao,,5 x computadores,,,,175.0,ok
+DF,Brasília,5300108,ASSOCIAÇÃO BENEFICENTE ENSINE A PESCAR - ABEP,70,nao,,5 x computadores,,,,350.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO BENEFICENTE ÁGAPE,20,nao,,5 x computadores,,,,100.0,ok
 DF,Brasília,5300108,"ASSOCIAÇÃO BRASILEIRA DE COMUNICAÇÃO, CULTURA, ESPORTE E LAZER-ABCCEL",20,nao,,5 x computadores,,,,100.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO CASA DE APOIO A COMUNIDADE-ACAC,10,nao,,5 x computadores,,,,50.0,ok
@@ -1353,7 +1353,7 @@ DF,Brasília,5300108,ASSOCIAÇÃO CRISTÃ DO LAGO NORTE - ACLN,10,nao,,5 x compu
 DF,Brasília,5300108,ASSOCIAÇÃO CULTURAL E DE COMUNICAÇÃO COMUNITÁRIA DA VILA PLANALTO — AC3VIP,5,nao,,5 x computadores,,,,25.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO DAS ASSOCIACOES DOS MORADORES DE PONTE ALTA NORTE E REGIAO/ AMPAR - DF,3,nao,,5 x computadores,,,,15.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO DAS ETNIAS CIGANAS DO BRASIL,2,nao,,5 x computadores,,,,10.0,ok
-DF,Brasília,5300108,ASSOCIAÇÃO DAS MULHERES DE SOBRADINHO - II (AMES II),10,nao,,5 x computadores,,,,50.0,ok
+DF,Brasília,5300108,ASSOCIAÇÃO DAS MULHERES DE SOBRADINHO - II (AMES II),5,nao,,5 x computadores,,,,25.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO DAS MULHERES DE SOBRADINHO II,6,nao,,5 x computadores,,,,30.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO DAS MULHERES UNIDAS DE BRASÍLIA - AMUS,10,nao,,5 x computadores,,,,50.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO DAS OBRAS PAVONIANAS DE ASSISTÊNCIA - CEAL,21,nao,,5 x computadores,,,,105.0,ok
@@ -1392,7 +1392,7 @@ DF,Brasília,5300108,ASSOCIAÇÃO GERAÇÃO VIVA,8,nao,,5 x computadores,,,,40.0
 DF,Brasília,5300108,ASSOCIAÇÃO INTERNACIONAL MAYLÈ SARA KALI — AMSK/BRASIL,2,nao,,5 x computadores,,,,10.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO MARIA DA CONCEIÇÃO - ASMC,7,nao,,5 x computadores,,,,35.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO MISSÃO ESPERANÇA,50,nao,,5 x computadores,,,,250.0,ok
-DF,Brasília,5300108,ASSOCIAÇÃO MOVIMENTO DAS MULHERES ATUANTES DE SAMAMBAIA,2,nao,,5 x computadores,,,,10.0,ok
+DF,Brasília,5300108,ASSOCIAÇÃO MOVIMENTO DAS MULHERES ATUANTES DE SAMAMBAIA,4,nao,,5 x computadores,,,,20.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO MULHERES UNIDAS DE BRASÍLIA-AMUS,15,nao,,5 x computadores,,,,75.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO MUNDO DOS ARTESANATOS DF,10,nao,,5 x computadores,,,,50.0,ok
 DF,Brasília,5300108,ASSOCIAÇÃO MÃO AMIGA,1,nao,,5 x computadores,,,,5.0,ok
@@ -1410,7 +1410,7 @@ DF,Brasília,5300108,AÇÃO SOCIAL SOU NOTAVÉL,10,nao,,5 x computadores,,,,50.0
 DF,Brasília,5300108,BIBLIOTECA PUBLICA DA ESTRUTURAL,20,nao,,5 x computadores,,,,100.0,ok
 DF,Brasília,5300108,CAIC JÚLIA KUBITSCHEK DE OLIVEIRA,40,sim,53005309,matriculas (INEP/Censo Escolar),1112,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,1112.0,ok
 DF,Brasília,5300108,CAIC SANTA PAULINA,2,sim,53006712,matriculas (INEP/Censo Escolar),908,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,908.0,ok
-DF,Brasília,5300108,CAIXA BENEFICENTE EDUCACIONAL BOM SAMARITANO,2,nao,,5 x computadores,,,,10.0,ok
+DF,Brasília,5300108,CAIXA BENEFICENTE EDUCACIONAL BOM SAMARITANO,1,nao,,5 x computadores,,,,5.0,ok
 DF,Brasília,5300108,CAIXA ESCOLAR DA COORDENAÇÃO REGIONAL DE ENSINO DE SAMAMBAIA,1,nao,,5 x computadores,,,,5.0,ok
 DF,Brasília,5300108,CAIXA ESCOLAR DA CRE DE SANTA MARIA,1,nao,,5 x computadores,,,,5.0,ok
 DF,Brasília,5300108,CAIXA ESCOLAR DA ESCOLA CLASSE VILA DO BOA,10,sim,53012496,matriculas (INEP/Censo Escolar),261,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,261.0,ok
@@ -1421,7 +1421,7 @@ DF,Brasília,5300108,CAIXA ESCOLAR DO CENTRO DE EDUCAÇÃO INFANTIL 01 DO RIACHO
 DF,Brasília,5300108,CAIXA ESCOLAR DO CENTRO DE ENSINO ESPECIAL 02 DE CEILÂNDIA,20,sim,53012771,matricula ainda nao confirmada no QEdu,,,,,pendente
 DF,Brasília,5300108,CAIXA ESCOLAR DO CENTRO DE ENSINO FUNDAMENTAL 09 DE TAGUATINGA,20,sim,53003489,matricula ainda nao confirmada no QEdu,,,,,pendente
 DF,Brasília,5300108,CAIXA ESCOLAR DO CENTRO DE ENSINO MEDIO AVE BRANCA,10,sim,53003632,matriculas (INEP/Censo Escolar),1917,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,1917.0,ok
-DF,Brasília,5300108,CAIXA ESCOLAR DO CENTRO FUNDAMENTAL VARGEM BONITA,10,sim,53009460,matriculas (INEP/Censo Escolar),262,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,262.0,ok
+DF,Brasília,5300108,CAIXA ESCOLAR DO CENTRO FUNDAMENTAL VARGEM BONITA,5,sim,53009460,matriculas (INEP/Censo Escolar),262,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,262.0,ok
 DF,Brasília,5300108,CAIXA ESCOLAR DO CEPI PINHEIRINHO ROXO DO REC DAS EMAS,20,sim,53017323,matricula ainda nao confirmada no QEdu,,,,,pendente
 DF,Brasília,5300108,CAIXA ESCOLAR ENSINO FUNDAMENTAL 01 DE SOBRADINHO,10,sim,53005333,matriculas (INEP/Censo Escolar),534,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,534.0,ok
 DF,Brasília,5300108,CAPS AD DE SANTA MARIA,5,nao,,5 x computadores,,,,25.0,ok
@@ -2486,12 +2486,12 @@ MA,Codó,2103307,UNIDADE ESCOLAR MUNICIPAL DESEMBARGADOR SARNEY DE ARAUJO COSTA,
 MA,Codó,2103307,UNIDADE ESCOLAR MUNICIPAL MARIA ALICE MACHADO,10,sim,21148872,matriculas (INEP/Censo Escolar),230,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,230.0,ok
 MA,Codó,2103307,UNIDADE ESCOLAR MUNICIPAL ROSALINA ZAIDAN,10,sim,21148899,matriculas (INEP/Censo Escolar),135,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,135.0,ok
 MA,Codó,2103307,UNIDADE INTEGRADA MUN EVANGELICA ESTEVAM ANGELO DE SOUZA,10,sim,21202265,matriculas (INEP/Censo Escolar),606,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,606.0,ok
-MA,Codó,2103307,UNIDADE INTEGRADA MUNICIPAL ANANIAS MURAD,10,sim,21145989,matriculas (INEP/Censo Escolar),160,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,160.0,ok
+MA,Codó,2103307,UNIDADE INTEGRADA MUNICIPAL ANANIAS MURAD,20,sim,21145989,matriculas (INEP/Censo Escolar),160,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,160.0,ok
 MA,Codó,2103307,UNIDADE INTEGRADA MUNICIPAL GOVERNADOR ARCHER,10,sim,21148570,matriculas (INEP/Censo Escolar),558,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,558.0,ok
 MA,Coelho Neto,2103406,CENTRO DE EDUCAÇÃO PROFESSOR ANTÔNIO NONATO SAMPAIO,2,sim,21152950,matriculas (INEP/Censo Escolar),695,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,695.0,ok
 MA,Coelho Neto,2103406,CENTRO DE ENSINO COELHO NETO,2,sim,21153930,matricula ainda nao confirmada no QEdu,,,,,pendente
 MA,Coelho Neto,2103406,CENTRO DE ENSINO JUSTINO SILVA BASTOS,2,sim,21153914,matriculas (INEP/Censo Escolar),609,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,609.0,ok
-MA,Coelho Neto,2103406,CENTRO EDUCA MAIS CARLOS MAGNO DUQUE BACELAR,20,sim,21153922,matriculas (INEP/Censo Escolar),236,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,236.0,ok
+MA,Coelho Neto,2103406,CENTRO EDUCA MAIS CARLOS MAGNO DUQUE BACELAR,10,sim,21153922,matriculas (INEP/Censo Escolar),236,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,236.0,ok
 MA,Coelho Neto,2103406,ESCOLA MUNICIPAL DR BENEDITO DUARTE,20,sim,21153655,matriculas (INEP/Censo Escolar),180,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,180.0,ok
 MA,Coelho Neto,2103406,IEMA PLENO COELHO NETO,10,sim,21288780,matriculas (INEP/Censo Escolar),426,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,426.0,ok
 MA,Colinas,2103505,CENTRO DE ENSINO DR ANTONIO JORGE DINO,2,sim,21167125,matriculas (INEP/Censo Escolar),325,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,325.0,ok
@@ -2739,12 +2739,12 @@ MA,Pio XII,2108702,CAIXA ESCOLAR JANSEN VELOSO,10,sim,21108285,matriculas (INEP/
 MA,Pirapemas,2108801,CENTRO EDUCA MAIS PIRAPEMAS,10,sim,21061181,matriculas (INEP/Censo Escolar),174,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,174.0,ok
 MA,Pirapemas,2108801,SECRETARIA MUNICIPAL DE EDUCAÇÃO DE PIRAPEMAS,60,nao,,5 x computadores,,,,300.0,ok
 MA,Pirapemas,2108801,UNIDADE INTEGRADA ANTÔNIO TEIXEIRA RIBEIRO,15,sim,21060363,matriculas (QEdu),73,2025,https://qedu.org.br/escola/21060363-unidade-integrada-antonio-teixeira-ribeiro,73.0,ok
-MA,Pirapemas,2108801,UNIDADE INTEGRADA CONCEIÇÃO DE MARIA CUNHA SOUSA,10,sim,21061157,matriculas (INEP/Censo Escolar),122,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,122.0,ok
+MA,Pirapemas,2108801,UNIDADE INTEGRADA CONCEIÇÃO DE MARIA CUNHA SOUSA,20,sim,21061157,matriculas (INEP/Censo Escolar),122,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,122.0,ok
 MA,Pirapemas,2108801,UNIDADE INTEGRADA LEÔNIDAS RODOLFO PESSOA,15,sim,21060576,matriculas (QEdu),208,2025,https://qedu.org.br/escola/21060576-unidade-integrada-leonidas-rodolfo-pessoa,208.0,ok
 MA,Porto Franco,2109007,CENTRO DE ENSINO FORTUNATO MOREIRA NETO,2,sim,21199365,matriculas (INEP/Censo Escolar),649,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,649.0,ok
 MA,Porto Franco,2109007,IEMA UNIDADE PLENA PORTO FRANCO,10,sim,21291845,matricula ainda nao confirmada no QEdu,,,,,pendente
 MA,Poção de Pedras,2108900,CENTRO EDUCACIONAL PROFESSOR AUGUSTO INACIO PINHEIRO,20,sim,21108331,matriculas (INEP/Censo Escolar),323,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,323.0,ok
-MA,Presidente Dutra,2109106,CENTRO DE ENSINO EURICO RIBEIRO,4,sim,21160015,escola ja contada em outro ponto (matricula conta uma vez),482,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,0.0,ok
+MA,Presidente Dutra,2109106,CENTRO DE ENSINO EURICO RIBEIRO,2,sim,21160015,escola ja contada em outro ponto (matricula conta uma vez),482,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,0.0,ok
 MA,Presidente Dutra,2109106,CENTRO DE ENSINO GOVERNADOR EUGENIO BARROS,2,sim,21192806,matriculas (INEP/Censo Escolar),102,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,102.0,ok
 MA,Presidente Dutra,2109106,CENTRO DE ENSINO GOVERNADOR LUÍS ROCHA,2,sim,21131368,matricula ainda nao confirmada no QEdu,,,,,pendente
 MA,Presidente Dutra,2109106,CENTRO DE ENSINO PADRE ANCHIETA,3,sim,21131422,matriculas (INEP/Censo Escolar),629,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,629.0,ok
@@ -3387,7 +3387,7 @@ MG,Belo Horizonte,3106200,CIDADE OZANAM OBRA UNIDA DA SSVP/CASA DO ANCIÃO FRANC
 MG,Belo Horizonte,3106200,COLETIVO MULHERES DA VILA,9,nao,,5 x computadores,,,,45.0,ok
 MG,Belo Horizonte,3106200,COMISSÃO FÉ E ESPERANÇA DA VILA PINHO,52,nao,,5 x computadores,,,,260.0,ok
 MG,Belo Horizonte,3106200,COMUNIDADE BATISTA DA GLÓRIA DE DEUS,12,nao,,5 x computadores,,,,60.0,ok
-MG,Belo Horizonte,3106200,COMUNIDADE KOLPING MINAS CAIXA,34,nao,,5 x computadores,,,,170.0,ok
+MG,Belo Horizonte,3106200,COMUNIDADE KOLPING MINAS CAIXA,46,nao,,5 x computadores,,,,230.0,ok
 MG,Belo Horizonte,3106200,COMUNIDADE KOLPING PADRE TEODORO DA VILA BELÉM,12,nao,,5 x computadores,,,,60.0,ok
 MG,Belo Horizonte,3106200,COMUNIDADE KOLPING PADRE TEODORO DA VILA BELÉM - CKPTVB,6,nao,,5 x computadores,,,,30.0,ok
 MG,Belo Horizonte,3106200,CONSELHO COMUNITÁRIO DO CENTRO SOCIAL URBANO DO BARREIRO,20,nao,,5 x computadores,,,,100.0,ok
@@ -3399,7 +3399,7 @@ MG,Belo Horizonte,3106200,CRAS ALTO VERAS CRUZ,2,nao,,5 x computadores,,,,10.0,o
 MG,Belo Horizonte,3106200,CRAS APOLÔNIA,11,nao,,5 x computadores,,,,55.0,ok
 MG,Belo Horizonte,3106200,CRAS ARTHUR DE SÁ,11,nao,,5 x computadores,,,,55.0,ok
 MG,Belo Horizonte,3106200,CRAS CONFISCO,11,nao,,5 x computadores,,,,55.0,ok
-MG,Belo Horizonte,3106200,CRAS COQUEIRAL,26,nao,,5 x computadores,,,,130.0,ok
+MG,Belo Horizonte,3106200,CRAS COQUEIRAL,17,nao,,5 x computadores,,,,85.0,ok
 MG,Belo Horizonte,3106200,CRAS DANDARA,8,nao,,5 x computadores,,,,40.0,ok
 MG,Belo Horizonte,3106200,CRAS GRANJA DE FREITAS,10,nao,,5 x computadores,,,,50.0,ok
 MG,Belo Horizonte,3106200,CRAS HAVAÍ - RUA DONA NICOLINA DE LIMA,11,nao,,5 x computadores,,,,55.0,ok
@@ -4022,7 +4022,7 @@ MS,Campo Grande,5002704,INSTITUTO SEMENTES DO AMANHECER,10,nao,,5 x computadores
 MS,Campo Grande,5002704,LIGA PRODUÇÕES (PRODUTORA DA LIGA BREAKING),5,nao,,5 x computadores,,,,25.0,ok
 MS,Campo Grande,5002704,MOVIMENTO DE APOIO SOCIAL,1,nao,,5 x computadores,,,,5.0,ok
 MS,Campo Grande,5002704,PROJETO SIMÃO,1,nao,,5 x computadores,,,,5.0,ok
-MS,Campo Grande,5002704,SECRETARIA DE ESTADO DE GOVERNO E GESTÃO ESTRATEGICA (BIOPARQUE PANTANAL),60,nao,,5 x computadores,,,,300.0,ok
+MS,Campo Grande,5002704,SECRETARIA DE ESTADO DE GOVERNO E GESTÃO ESTRATEGICA (BIOPARQUE PANTANAL),90,nao,,5 x computadores,,,,450.0,ok
 MS,Campo Grande,5002704,TEATRAL GRUPO DE RISCO,3,nao,,5 x computadores,,,,15.0,ok
 MS,Caracol,5002803,EM JÃO JOSÉ LEITE DA SILVA,10,sim,50014374,matriculas (INEP/Censo Escolar) [via planilha de pares],554,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,554.0,ok
 MS,Chapadão do Sul,5002951,PREFEITURA DE CHAPADÃO DO SUL,30,nao,,5 x computadores,,,,150.0,ok
@@ -4034,7 +4034,7 @@ MS,Deodápolis,5003454,ESCOLA MUNICIPAL ELIZABETE LUCENA CAMPOS POLO,10,sim,5001
 MS,Dourados,5003702,ALDEIAS INDÍGENAS GUARANI KAIOWÁ - BORORO,10,nao,,5 x computadores,,,,50.0,ok
 MS,Dourados,5003702,ALDEIAS INDÍGENAS GUARANI KAIOWÁ - JAGUAPIRU,10,nao,,5 x computadores,,,,50.0,ok
 MS,Dourados,5003702,ASSOCIAÇÃO DE PAIS E MESTRES DA ESCOLA ESTADUAL VILMAR VIEIRA MATOS,10,nao,,5 x computadores,,,,50.0,ok
-MS,Dourados,5003702,ESCOLA DE ENSINO PÚBLICO INDIGENA PA'I CHIQUITO,8,sim,50029495,matriculas (INEP/Censo Escolar),38,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,38.0,ok
+MS,Dourados,5003702,ESCOLA DE ENSINO PÚBLICO INDIGENA PA'I CHIQUITO,4,sim,50029495,matriculas (INEP/Censo Escolar),38,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,38.0,ok
 MS,Dourados,5003702,ESCOLA ESTADUAL VILMAR VIEIRA MATOS,10,sim,50016032,matriculas (INEP/Censo Escolar),1461,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,1461.0,ok
 MS,Dourados,5003702,ESCOLA MUNICIPAL CLARICE BASTOS ROSA,10,sim,50016105,matriculas (INEP/Censo Escolar),805,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,805.0,ok
 MS,Dourados,5003702,ESCOLA MUNICIPAL FREI EUCÁRIO SCHIMITT,10,sim,50016300,matriculas (INEP/Censo Escolar),321,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,321.0,ok
@@ -5086,7 +5086,7 @@ PB,Patos,2510808,PREFEITURA DE PATOS - TELECENTRO IPÊ,6,nao,,5 x computadores,,
 PB,Patos,2510808,PREFEITURA DE PATOS - TELECENTRO JATOBÁ,6,nao,,5 x computadores,,,,30.0,ok
 PB,Patos,2510808,PREFEITURA DE PATOS - TELECENTRO JUAZEIRO,6,nao,,5 x computadores,,,,30.0,ok
 PB,Patos,2510808,PREFEITURA DE PATOS - TELECENTRO UMBUZEIRO,6,nao,,5 x computadores,,,,30.0,ok
-PB,Patos,2510808,ROTARY CLUB DE PATOS PB,10,nao,,5 x computadores,,,,50.0,ok
+PB,Patos,2510808,ROTARY CLUB DE PATOS PB,20,nao,,5 x computadores,,,,100.0,ok
 PB,Paulista,2510907,CASA DE JUVENTUDE DE PAULISTA,6,nao,,5 x computadores,,,,30.0,ok
 PB,Paulista,2510907,CENTRO DE REABILITAÇÃO E EDUCAÇÃO INFANTIL ANJO DA GUARDA,11,nao,,5 x computadores,,,,55.0,ok
 PB,Picuí,2511400,"ASSOCIAÇÃO COMUNITÁRIA DE MULHERES PRODUTORAS DA AGRICULTORA FAMILIAR EM QUIXABA, PICUI E REGIÃO",1,nao,,5 x computadores,,,,5.0,ok
@@ -5137,7 +5137,7 @@ PB,Taperoá,2516508,CASA DO MENOR SÃO MIGUEL ARCANJO,10,nao,,5 x computadores,,
 PB,Taperoá,2516508,ECIT MELQUÍADES VILAR,10,sim,25050435,matriculas (INEP/Censo Escolar),147,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,147.0,ok
 PB,Várzea,2517100,EMEIF SANDOVAL RUBENS DE FIGUEIREDO,10,sim,25040715,matriculas (INEP/Censo Escolar),269,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,269.0,ok
 PE,Abreu e Lima,2600054,ANTÃO SOARES VIANA - CECOM,11,sim,26157969,matriculas (INEP/Censo Escolar),301,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,301.0,ok
-PE,Abreu e Lima,2600054,ASSOCIAÇÃO DOS MORADORES DO BAIRRO DE DESTERRO,20,nao,,5 x computadores,,,,100.0,ok
+PE,Abreu e Lima,2600054,ASSOCIAÇÃO DOS MORADORES DO BAIRRO DE DESTERRO,10,nao,,5 x computadores,,,,50.0,ok
 PE,Abreu e Lima,2600054,CENTRO DE ATENDIMENTO SOCIOEDUCATIVO (CASE),11,nao,,5 x computadores,,,,55.0,ok
 PE,Agrestina,2600302,CASA DE JUVENTUDE DE AGRESTINA,11,nao,,5 x computadores,,,,55.0,ok
 PE,Agrestina,2600302,ESPAÇO CIÊNCIA (MUSEU INTERATIVO),11,nao,,5 x computadores,,,,55.0,ok
@@ -5537,7 +5537,7 @@ PE,Serra Talhada,2613909,SALA DO EMPREENDEDOR DE SERRA TALHADA,4,nao,,5 x comput
 PE,Serra Talhada,2613909,SANTA RITA,1,nao,,5 x computadores,,,,5.0,ok
 PE,Serra Talhada,2613909,SECRETARIA DE ILUMINAÇÃO PÚBLICA,1,nao,,5 x computadores,,,,5.0,ok
 PE,Serra Talhada,2613909,SECRETARIA EXECUTIVA DE RECEITA MUNICIPAL,8,nao,,5 x computadores,,,,40.0,ok
-PE,Serra Talhada,2613909,TAUAPIRANGA,1,nao,,5 x computadores,,,,5.0,ok
+PE,Serra Talhada,2613909,TAUAPIRANGA,2,nao,,5 x computadores,,,,10.0,ok
 PE,Serra Talhada,2613909,UNIDADE MUNICIPAL DE CADASTRO,1,nao,,5 x computadores,,,,5.0,ok
 PE,Sertânia,2614105,ASSOCIAÇÃO DOS ARTESÃOS E ARTISTAS POPULARES DE SERTÂNIA,11,nao,,5 x computadores,,,,55.0,ok
 PE,Sertânia,2614105,CASA DE JUVENTUDE DE SERTÂNIA,11,nao,,5 x computadores,,,,55.0,ok
@@ -5557,7 +5557,7 @@ PE,Tamandaré,2614857,PREFEITURA MUNICIPAL DE TAMANDARÉ,10,nao,,5 x computadore
 PE,Tracunhaém,2615508,CONSELHO ESCOLAR J.C - ESCOLA MUNICIPAL JOAQUIM CANUTO DE ARAÚJO,10,nao,,5 x computadores,,,,50.0,ok
 PE,Tracunhaém,2615508,ESCOLA MUNICIPAL PROFESSORA MARIA CLEMILDA COELHO  DA SILVA- MUNICIPIO DE TRACUNHAEM,11,sim,26194724,matriculas (INEP/Censo Escolar),181,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,181.0,ok
 PE,Trindade,2615607,FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL,80,nao,,5 x computadores,,,,400.0,ok
-PE,Verdejante,2616100,ESCOLA JOAQUIM TAVARES DE SÁ,22,sim,26014440,matriculas (INEP/Censo Escolar),447,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,447.0,ok
+PE,Verdejante,2616100,ESCOLA JOAQUIM TAVARES DE SÁ,11,sim,26014440,matriculas (INEP/Censo Escolar),447,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,447.0,ok
 PI,Altos,2200400,COLÔNIA AGRICOLA PENAL MAJOR CESAR OLIVEIRA,10,nao,,5 x computadores,,,,50.0,ok
 PI,Altos,2200400,UNIDADE ESCOLAR MUNDICO DA PAZ - PI - 10,10,sim,22017488,matriculas (INEP/Censo Escolar),252,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,252.0,ok
 PI,Amarante,2200509,ASSOCIAÇÃO DA NEGRITUDE DO QUILOMBO MIMBO,10,nao,,5 x computadores,,,,50.0,ok
@@ -6079,7 +6079,7 @@ PR,São Carlos do Ivaí,4124608,APMF COLÉGIO ESTADUAL SÃO CARLOS DO LVAÍ EFM,
 PR,São Jerônimo da Serra,4124707,CASA DE REPOUSO MINEIRÃO SÃO JERONIMO,2,nao,,5 x computadores,,,,10.0,ok
 PR,São Jerônimo da Serra,4124707,COLÉGIO ESTADUAL DO CAMPOS SÃO JORGE,10,sim,41041887,matriculas (INEP/Censo Escolar),121,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,121.0,ok
 PR,São Jerônimo da Serra,4124707,CONSELHO TUTELAR DE SÃO JERONIMO DA SERRA,4,nao,,5 x computadores,,,,20.0,ok
-PR,São Jorge d'Oeste,4125209,DEA/SAIC/MMA - CASA FAMILIAR RURAL,6,nao,,5 x computadores,,,,30.0,ok
+PR,São Jorge d'Oeste,4125209,DEA/SAIC/MMA - CASA FAMILIAR RURAL,12,nao,,5 x computadores,,,,60.0,ok
 PR,São José dos Pinhais,4125506,CENTRO DA JUVENTUDE SÃO JOSÉ DOS PINHAIS,10,nao,,5 x computadores,,,,50.0,ok
 PR,São João do Caiuá,4124905,ESCOLA MUNICIPAL MARIA CERNAKI,8,sim,41003756,matriculas (INEP/Censo Escolar),414,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,414.0,ok
 PR,São João do Ivaí,4125001,PREFEITURA DO MUNICIPIO DE SÃO JOÃO DO IVAI,10,nao,,5 x computadores,,,,50.0,ok
@@ -6182,7 +6182,7 @@ RJ,Itaperuna,3302205,BOA VENTURA ESPORTE CLUBE,3,nao,,5 x computadores,,,,15.0,o
 RJ,Itaperuna,3302205,HOSPITAL SANTO ANTONIO DOS POBRES,3,nao,,5 x computadores,,,,15.0,ok
 RJ,Jacarezinho,B|RJ|JACAREZINHO,ASSOCIAÇÃO PRODUTORA KRIADAKÍ - RJ,10,nao,,5 x computadores,,,,50.0,ok
 RJ,Japeri,3302270,PREFEITURA MUNICIPAL DE JAPERI,150,nao,,5 x computadores,,,,750.0,ok
-RJ,Macaé,3302403,TELECENTRO DA PESCA MARÉ COLÔNIA DE PESCADORES Z-03,22,nao,,5 x computadores,,,,110.0,ok
+RJ,Macaé,3302403,TELECENTRO DA PESCA MARÉ COLÔNIA DE PESCADORES Z-03,11,nao,,5 x computadores,,,,55.0,ok
 RJ,Magé,3302502,ASSOCIAÇÃO BENEFICENTE E CULTURAL DESATA-ME,10,nao,,5 x computadores,,,,50.0,ok
 RJ,Magé,3302502,ASSOCIAÇÃO DE MORADORES DA VILA DOS PINHEIROS,3,nao,,5 x computadores,,,,15.0,ok
 RJ,Magé,3302502,INSTITUIÇÁO ESPIRITUALISTA ONI LEWA NJO,3,nao,,5 x computadores,,,,15.0,ok
@@ -6882,7 +6882,7 @@ RS,Porto Alegre,4314902,ESCOLA MUNICIPAL DE ENSINO FUNDAMENTAL CHAPÉU DO SOL,16
 RS,Porto Alegre,4314902,ESCOLA TÉCNICA ESTADUAL PAROBÉ,20,sim,43105688,matriculas (INEP/Censo Escolar),605,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,605.0,ok
 RS,Porto Alegre,4314902,ESTÚDIO DE ARTE E CULTURA RESTINGA CREW,5,nao,,5 x computadores,,,,25.0,ok
 RS,Porto Alegre,4314902,FEDERAÇÃO DAS ASSOCIAÇÕES DAS COMUNIDADES REM. DE QUILOMBO - RS,5,nao,,5 x computadores,,,,25.0,ok
-RS,Porto Alegre,4314902,FEDERAÇÃO DAS ASSOCIAÇÕES DAS COMUNIDADES REMANESCENTES DE QUILOMBOS DO RIO GRANDE DO SUL,3,nao,,5 x computadores,,,,15.0,ok
+RS,Porto Alegre,4314902,FEDERAÇÃO DAS ASSOCIAÇÕES DAS COMUNIDADES REMANESCENTES DE QUILOMBOS DO RIO GRANDE DO SUL,6,nao,,5 x computadores,,,,30.0,ok
 RS,Porto Alegre,4314902,GRUPO TRADICIONALISTA GURIZADA CAMPEIRA,10,nao,,5 x computadores,,,,50.0,ok
 RS,Porto Alegre,4314902,GUAYI,15,nao,,5 x computadores,,,,75.0,ok
 RS,Porto Alegre,4314902,HOSPITAL SAO LUCAS DA PUCRS (UNIAO BRASILEIRA DE EDUCACAO E ASSISTENCIA),3,nao,,5 x computadores,,,,15.0,ok
@@ -6896,7 +6896,7 @@ RS,Porto Alegre,4314902,JORNAL NEGRITUDE,3,nao,,5 x computadores,,,,15.0,ok
 RS,Porto Alegre,4314902,LABORATÓRIO DE INFORMÁTICA (LAR ESPERANÇA DE PORTO ALEGRE),15,nao,,5 x computadores,,,,75.0,ok
 RS,Porto Alegre,4314902,MUSEU DA CULTURA HIP HOP RS,5,nao,,5 x computadores,,,,25.0,ok
 RS,Porto Alegre,4314902,OBRA SOCIAL IMACULADO CORAÇÃO DE MARIA - OSICOM,10,nao,,5 x computadores,,,,50.0,ok
-RS,Porto Alegre,4314902,PAVILHÃO ECO SUSTENTÁVEL DA CULTURA HIPHOP E DOS ESPORTES RADICAIS,10,nao,,5 x computadores,,,,50.0,ok
+RS,Porto Alegre,4314902,PAVILHÃO ECO SUSTENTÁVEL DA CULTURA HIPHOP E DOS ESPORTES RADICAIS,5,nao,,5 x computadores,,,,25.0,ok
 RS,Porto Alegre,4314902,PEQUENA CASA DA CRIANÇA,25,nao,,5 x computadores,,,,125.0,ok
 RS,Porto Alegre,4314902,PREFEITURA DE PORTO ALEGRE -1- (CNPJ-Ong Parceiros Voluntarios),200,nao,,5 x computadores,,,,1000.0,ok
 RS,Porto Alegre,4314902,PREFEITURA DE PORTO ALEGRE -2- (CNPJ-Ong Parceiros Voluntarios),100,nao,,5 x computadores,,,,500.0,ok
@@ -7385,6 +7385,7 @@ SP,São Paulo,3550308,ASSOCIACÃO DOS MORADORES DO CONJUNTO HABITACIONAL TEOTONI
 SP,São Paulo,3550308,ASSOCIAÇÃO AMIGOS DE BAIRRO VILA FRANCA E ADJECÊNCIAS,5,nao,,5 x computadores,,,,25.0,ok
 SP,São Paulo,3550308,ASSOCIAÇÃO AMIGOS DO BEM DA CORAL,15,nao,,5 x computadores,,,,75.0,ok
 SP,São Paulo,3550308,ASSOCIAÇÃO AMIGOS DO JARDIM IPANEMA,1,nao,,5 x computadores,,,,5.0,ok
+SP,São Paulo,3550308,ASSOCIAÇÃO AMIGOS UNIDOS DE PINDAMONHAGABA,20,nao,,5 x computadores,,,,100.0,ok
 SP,São Paulo,3550308,ASSOCIAÇÃO ATLETAS DO FUTURO ITAIM PAULISTA,2,nao,,5 x computadores,,,,10.0,ok
 SP,São Paulo,3550308,ASSOCIAÇÃO ATLÉTICA BLD FUTSAL (IGREJA EVANGELICA PENTECOSTAL O BRASIL PARA CRISTO),15,nao,,5 x computadores,,,,75.0,ok
 SP,São Paulo,3550308,ASSOCIAÇÃO BENEFICENTE CAMINHO DE LUZ - ABECAL,10,nao,,5 x computadores,,,,50.0,ok
@@ -7535,7 +7536,7 @@ SP,São Paulo,3550308,CTA - SANTANA (Secretaria do Governo Municipal de São Pau
 SP,São Paulo,3550308,CTA - SANTO AMARO (Secretaria do Governo Municipal de São Paulo),15,nao,,5 x computadores,,,,75.0,ok
 SP,São Paulo,3550308,CTA - SÃO MATEUS (Secretaria do Governo Municipal de São Paulo),15,nao,,5 x computadores,,,,75.0,ok
 SP,São Paulo,3550308,CUIDANDO EM AMOR - IGREJA EVANGELICA BATISTA GETSEMANI,5,nao,,5 x computadores,,,,25.0,ok
-SP,São Paulo,3550308,DESENVOLVIMENTO SOCIAL INCLUSIVO - GRUPO DESIN,10,nao,,5 x computadores,,,,50.0,ok
+SP,São Paulo,3550308,DESENVOLVIMENTO SOCIAL INCLUSIVO - GRUPO DESIN,20,nao,,5 x computadores,,,,100.0,ok
 SP,São Paulo,3550308,E.E.PROFª MARIA VERA LOMBARDI SIQUEIRA,10,sim,35910259,matriculas (INEP/Censo Escolar) [via planilha de pares],752,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,752.0,ok
 SP,São Paulo,3550308,ENSINAPREV,10,nao,,5 x computadores,,,,50.0,ok
 SP,São Paulo,3550308,ESCOLA ESTADUAL FILOMENA MATARAZZO,30,sim,35002744,matriculas (INEP/Censo Escolar),515,2025,https://github.com/omateusavelino-collab/computadores-dados/releases/download/microdados-2025/microdados_censo_escolar_2025_.zip,515.0,ok
@@ -7547,7 +7548,7 @@ SP,São Paulo,3550308,FUNDAÇAO COMUNIDADAE DA GRAÇA,10,nao,,5 x computadores,,
 SP,São Paulo,3550308,FUNDAÇÃO COMUNIDADE DE GRAÇA,10,nao,,5 x computadores,,,,50.0,ok
 SP,São Paulo,3550308,G.R.C.S. ESCOLA DE SAMBA ACADEMICOS O TUCURUVI,30,nao,,5 x computadores,,,,150.0,ok
 SP,São Paulo,3550308,GRCESC BLOCO DOS ESFARRAPADOS,5,nao,,5 x computadores,,,,25.0,ok
-SP,São Paulo,3550308,GREMIO RECREATIVO CULTURAL ESCOLA DE SAMBA STO AMARO,20,nao,,5 x computadores,,,,100.0,ok
+SP,São Paulo,3550308,GREMIO RECREATIVO CULTURAL ESCOLA DE SAMBA STO AMARO,10,nao,,5 x computadores,,,,50.0,ok
 SP,São Paulo,3550308,GREMIO RECREATIVO FAVELA,35,nao,,5 x computadores,,,,175.0,ok
 SP,São Paulo,3550308,GRUPO PELA VIDDA,10,nao,,5 x computadores,,,,50.0,ok
 SP,São Paulo,3550308,GRÊMIO RECREATIVO CULTURAL ESCOLA DE SAMBA SANTO AMARO,5,nao,,5 x computadores,,,,25.0,ok
@@ -7575,6 +7576,7 @@ SP,São Paulo,3550308,INSTITUTO NAÇÃO,5,nao,,5 x computadores,,,,25.0,ok
 SP,São Paulo,3550308,INSTITUTO PEDRO HENRIQUE DE DIREITOS HUMANOS,20,nao,,5 x computadores,,,,100.0,ok
 SP,São Paulo,3550308,INSTITUTO POPULAR PAULO FREIRE,10,nao,,5 x computadores,,,,50.0,ok
 SP,São Paulo,3550308,INSTITUTO POPULAR PAULO FREIRE PAULISRA,12,nao,,5 x computadores,,,,60.0,ok
+SP,São Paulo,3550308,INSTITUTO PROFESSORA TERESA CRISTINA,20,nao,,5 x computadores,,,,100.0,ok
 SP,São Paulo,3550308,INSTITUTO RAINHA DA PAZ - SITIO CONCEIÇÃO,3,nao,,5 x computadores,,,,15.0,ok
 SP,São Paulo,3550308,INSTITUTO ROGACIONISTA SANTO ANIBAL,11,nao,,5 x computadores,,,,55.0,ok
 SP,São Paulo,3550308,INSTITUTO SOCIAL CULTURAL E EDUCACIONAL VALDETE DE OLIVEIRA,30,nao,,5 x computadores,,,,150.0,ok

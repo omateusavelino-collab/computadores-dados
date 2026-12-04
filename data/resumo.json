@@ -1,9 +1,9 @@
 {
  "gerado_em": "2026-12-04",
  "doacoes": {
-  "computadores": 89234,
+  "computadores": 89345,
   "municipios": 1684,
-  "pontos": 7823,
+  "pontos": 7825,
   "por_ano": {
    "2010": {
     "computadores": 6,
@@ -11,7 +11,7 @@
     "pontos": 1
    },
    "2011": {
-    "computadores": 1382,
+    "computadores": 1377,
     "municipios": 107,
     "pontos": 163
    },
@@ -31,7 +31,7 @@
     "pontos": 142
    },
    "2015": {
-    "computadores": 1286,
+    "computadores": 1316,
     "municipios": 41,
     "pontos": 93
    },
@@ -46,12 +46,12 @@
     "pontos": 275
    },
    "2018": {
-    "computadores": 5309,
+    "computadores": 5312,
     "municipios": 101,
     "pontos": 350
    },
    "2019": {
-    "computadores": 5133,
+    "computadores": 5153,
     "municipios": 118,
     "pontos": 361
    },
@@ -61,7 +61,7 @@
     "pontos": 132
    },
    "2021": {
-    "computadores": 4830,
+    "computadores": 4831,
     "municipios": 133,
     "pontos": 350
    },
@@ -76,19 +76,19 @@
     "pontos": 489
    },
    "2024": {
-    "computadores": 15678,
+    "computadores": 15702,
     "municipios": 523,
     "pontos": 1520
    },
    "2025": {
-    "computadores": 17323,
+    "computadores": 17321,
     "municipios": 573,
     "pontos": 1688
    },
    "2026": {
-    "computadores": 15997,
+    "computadores": 16037,
     "municipios": 554,
-    "pontos": 1892
+    "pontos": 1894
    }
   },
   "por_uf": {
@@ -98,36 +98,36 @@
    "AP": 2735,
    "BA": 4220,
    "CE": 4511,
-   "DF": 6752,
+   "DF": 6803,
    "ES": 237,
    "GO": 5531,
-   "MA": 12011,
-   "MG": 9780,
-   "MS": 1627,
+   "MA": 12019,
+   "MG": 9783,
+   "MS": 1653,
    "MT": 2042,
    "PA": 5824,
-   "PB": 1773,
-   "PE": 4156,
+   "PB": 1783,
+   "PE": 4136,
    "PI": 885,
-   "PR": 3901,
-   "RJ": 4348,
+   "PR": 3907,
+   "RJ": 4337,
    "RN": 2144,
    "RO": 540,
    "RR": 428,
-   "RS": 3165,
+   "RS": 3163,
    "SC": 548,
    "SE": 885,
-   "SP": 7864,
+   "SP": 7904,
    "TO": 686
   },
   "impacto_social": {
    "regra": "instituicao de ensino = matriculas no QEdu (codigo INEP, conta uma vez); demais = 5 x computadores",
    "pessoas_total": null,
-   "pessoas_municipios_calculados": 555995,
+   "pessoas_municipios_calculados": 556075,
    "municipios_calculados": 1538,
    "municipios_pendentes": 146,
    "pessoas_escolas": 828625,
-   "pessoas_demais_5x": 300090,
+   "pessoas_demais_5x": 300705,
    "escolas_pontos": 2587,
    "escolas_via_pares": 161,
    "escolas_com_matricula": 2290,
@@ -140,9 +140,9 @@
   }
  },
  "formacao": {
-  "alunos": 99439,
-  "masculino": 45717,
-  "feminino": 53722,
+  "alunos": 100365,
+  "masculino": 46032,
+  "feminino": 54333,
   "cursos_distintos": 392,
   "municipios": 44,
   "por_ano": {
@@ -238,24 +238,24 @@
     "municipios": 14
    },
    "2024": {
-    "alunos": 17760,
-    "masculino": 7745,
-    "feminino": 10015,
+    "alunos": 17489,
+    "masculino": 7676,
+    "feminino": 9813,
     "cursos_distintos": 105,
     "municipios": 18
    },
    "2025": {
-    "alunos": 24885,
-    "masculino": 10382,
-    "feminino": 14503,
+    "alunos": 24909,
+    "masculino": 10398,
+    "feminino": 14511,
     "cursos_distintos": 89,
     "municipios": 22
    },
    "2026": {
-    "alunos": 17003,
-    "masculino": 7441,
-    "feminino": 9562,
-    "cursos_distintos": 114,
+    "alunos": 18176,
+    "masculino": 7809,
+    "feminino": 10367,
+    "cursos_distintos": 115,
     "municipios": 35
    }
   },
@@ -267,8 +267,8 @@
    "CE": 5718,
    "DF": 10558,
    "GO": 1970,
-   "MA": 2831,
-   "MG": 21878,
+   "MA": 2901,
+   "MG": 21607,
    "MS": 4867,
    "MT": 1068,
    "PA": 7200,
@@ -276,12 +276,12 @@
    "PE": 11055,
    "PI": 1398,
    "PR": 1957,
-   "RJ": 1218,
+   "RJ": 1612,
    "RO": 34,
    "RR": 766,
-   "RS": 4043,
+   "RS": 4252,
    "SE": 3404,
-   "SP": 8587,
+   "SP": 9111,
    "TO": 168
   }
  }
